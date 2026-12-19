@@ -114,7 +114,7 @@ export function BookingSection({
               Instant Local Confirmation
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-              Reserve your visit at Aurelia Dental Studio
+              Reserve your visit at Solis Dental Studio
             </h2>
             <p className="mt-3 text-base leading-relaxed text-slate-600">
               Pick a treatment, preferred specialist, and convenient time slot.
@@ -239,7 +239,7 @@ export function BookingSection({
                   <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center">
                     <a
                       href={getWhatsAppUrl(
-                        `Hi Aurelia Dental Studio, I just booked ${confirmed.serviceTitle} with ${confirmed.doctorName} on ${formatDisplayDate(confirmed.date)} at ${confirmed.timeSlot} (Ref: ${confirmed.referenceCode}).`
+                        `Hi Solis Dental Studio, I just booked ${confirmed.serviceTitle} with ${confirmed.doctorName} on ${formatDisplayDate(confirmed.date)} at ${confirmed.timeSlot} (Ref: ${confirmed.referenceCode}).`
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

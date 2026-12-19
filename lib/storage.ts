@@ -5,7 +5,7 @@ import type {
   CreateAppointmentInput,
 } from "@/types";
 
-const STORAGE_KEY = "aurelia_dental_appointments_v1";
+const STORAGE_KEY = "solis_dental_appointments_v1";
 
 function getSeedAppointments(): Appointment[] {
   const tomorrow = new Date();
@@ -23,7 +23,7 @@ function getSeedAppointments(): Appointment[] {
   return [
     {
       id: "seed-apt-1",
-      referenceCode: "ADS-2041",
+      referenceCode: "SDS-2041",
       patientName: "Priya Chitale",
       email: "priya.chitale@example.com",
       phone: "+91 98000 01101",
@@ -40,7 +40,7 @@ function getSeedAppointments(): Appointment[] {
     },
     {
       id: "seed-apt-2",
-      referenceCode: "ADS-2042",
+      referenceCode: "SDS-2042",
       patientName: "Siddharth Rao",
       email: "siddharth.rao@example.com",
       phone: "+91 98000 01102",
@@ -93,7 +93,7 @@ export function createAppointment(input: CreateAppointmentInput): Appointment {
   const referenceNumber = Math.floor(1000 + Math.random() * 9000);
   const newAppointment: Appointment = {
     id: `apt-${Date.now()}-${referenceNumber}`,
-    referenceCode: `ADS-${referenceNumber}`,
+    referenceCode: `SDS-${referenceNumber}`,
     patientName: input.patientName.trim(),
     email: input.email.trim(),
     phone: input.phone.trim(),

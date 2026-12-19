@@ -1,6 +1,6 @@
-# Aurelia Dental Studio
+# Solis Dental Studio
 
-Modern boutique dental clinic website and appointment booking app for **Aurelia Dental Studio** in Koregaon Park, Pune.
+Modern boutique dental clinic website and appointment booking app for **Solis Dental Studio** in Koregaon Park, Pune.
 
 ## Features
 

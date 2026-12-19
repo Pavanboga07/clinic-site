@@ -9,7 +9,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Aurelia Dental Studio | Boutique Dental Care in Pune",
+  title: "Solis Dental Studio | Boutique Dental Care in Pune",
   description:
     "Modern boutique dental clinic in Koregaon Park, Pune. Painless preventive care, teeth whitening, clear aligners, and ceramic implants with instant online booking.",
   icons: {

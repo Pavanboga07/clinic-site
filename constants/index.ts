@@ -1,16 +1,16 @@
 import type { DentalService, DoctorProfile } from "@/types";
 
 export const CLINIC_INFO = {
-  name: "Aurelia Dental Studio",
+  name: "Solis Dental Studio",
   tagline: "Modern boutique dentistry in the heart of Pune",
   city: "Pune, Maharashtra",
   address: "Suite 204, Lane 7, Koregaon Park, Pune 411001",
   phoneDisplay: "+91 98000 00120",
   phoneHref: "tel:+919800000120",
-  email: "care@aureliadental.in",
+  email: "care@solisdental.in",
   whatsappNumber: "919800000120",
   whatsappMessage:
-    "Hi Aurelia Dental Studio, I would like to book a dental appointment in Koregaon Park.",
+    "Hi Solis Dental Studio, I would like to book a dental appointment in Koregaon Park.",
   googleMapsUrl: "https://maps.google.com/?q=Koregaon+Park+Lane+7+Pune",
   hours: [
     { day: "Monday – Friday", time: "9:30 AM – 8:00 PM" },

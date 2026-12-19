@@ -62,7 +62,7 @@ export function ClinicHomeClient() {
                 </h1>
 
                 <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
-                  Aurelia Dental Studio pairs digital diagnostics with a calm
+                  Solis Dental Studio pairs digital diagnostics with a calm
                   boutique environment. From preventive cleanings to clear
                   aligners and ceramic implants, every treatment plan is
                   explained clearly upfront in INR.
@@ -112,7 +112,7 @@ export function ClinicHomeClient() {
                   <div className="overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-xl shadow-slate-200/60">
                     <Image
                       src="/assets/images/onboarding-img.png"
-                      alt="Specialist team at Aurelia Dental Studio Pune"
+                      alt="Specialist team at Solis Dental Studio Pune"
                       width={900}
                       height={700}
                       priority
@@ -413,7 +413,7 @@ export function ClinicHomeClient() {
             </Link>
           </div>
           <p className="text-xs text-slate-500">
-            © {new Date().getFullYear()} Aurelia Dental Studio. All rights
+            © {new Date().getFullYear()} Solis Dental Studio. All rights
             reserved.
           </p>
         </div>

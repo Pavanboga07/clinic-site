@@ -32,7 +32,7 @@ export function BrandLogo({ compact = false }: BrandLogoProps) {
       </span>
       <span className="flex flex-col leading-none">
         <span className="text-base font-bold tracking-tight text-slate-900">
-          Aurelia Dental
+          Solis Dental
         </span>
         {!compact && (
           <span className="mt-0.5 text-[11px] font-medium uppercase tracking-[0.14em] text-teal-700">
