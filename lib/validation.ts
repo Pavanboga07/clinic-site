@@ -12,7 +12,7 @@ export const BookingFormSchema = z.object({
     .trim()
     .regex(
       /^[+\d][\d\s-]{8,16}$/,
-      "Please enter a valid phone number (e.g. +91 98230 12345)."
+      "Please enter a valid phone number (e.g. +91 98000 00123)."
     ),
   serviceId: z.string().min(1, "Please select a dental service."),
   doctorId: z.string().min(1, "Please choose a preferred specialist."),

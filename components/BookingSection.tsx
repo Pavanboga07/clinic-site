@@ -305,7 +305,7 @@ export function BookingSection({
                       <input
                         id="phone"
                         type="tel"
-                        placeholder="+91 98230 12345"
+                        placeholder="+91 98000 00123"
                         className="clinic-input"
                         {...register("phone")}
                       />
